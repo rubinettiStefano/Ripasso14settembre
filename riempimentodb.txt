@@ -1,0 +1,20 @@
+-- Inserimento di 3 autori
+INSERT INTO `author` (`name`, `surname`) VALUES
+  ('George', 'Orwell'),
+  ('Jane', 'Austen'),
+  ('J.K.', 'Rowling');
+
+-- Supponiamo che gli ID generati siano 1, 2 e 3 rispettivamente
+
+-- Inserimento di 10 libri divisi tra i 3 autori
+INSERT INTO `book` (`title`, `year`, `autore_id`) VALUES
+  ('1984', 1949, 1),
+  ('Animal Farm', 1945, 1),
+  ('Pride and Prejudice', 1813, 2),
+  ('Sense and Sensibility', 1811, 2),
+  ('Emma', 1815, 2),
+  ('Harry Potter and the Philosopher\'s Stone', 1997, 3),
+  ('Harry Potter and the Chamber of Secrets', 1998, 3),
+  ('Harry Potter and the Prisoner of Azkaban', 1999, 3),
+  ('Harry Potter and the Goblet of Fire', 2000, 3),
+  ('Harry Potter and the Order of the Phoenix', 2003, 3);
